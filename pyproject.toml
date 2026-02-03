@@ -1,5 +1,5 @@
 [project]
-name = "safebreach-mcp-server"
+name = "iflow-mcp_safebreach_safebreach-mcp-server"
 version = "1.1.0"
 description = "SafeBreach MCP Server - Bridge AI agents with SafeBreach's Breach and Attack Simulation platform"
 readme = "README.md"
@@ -30,7 +30,6 @@ safebreach-mcp-playbook-server = "safebreach_mcp_playbook.playbook_server:main"
 
 # Multi-server launcher
 safebreach-mcp-all-servers = "start_all_servers:console_entry_point"
-safebreach-mcp-sequential = "start_servers_sequential:main"
 
 [tool.setuptools]
 py-modules = [
